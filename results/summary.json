@@ -1,0 +1,11 @@
+{
+  "project_id": "K-04",
+  "data_origin": "standard_ccps_equations",
+  "diameter_m": 124.95721202184922,
+  "duration_s": 9.694956105143474,
+  "thresholds_m": {
+    "r_37.5_kW_m2_m": 160.23431076820552,
+    "r_12.5_kW_m2_m": 277.5339673663128,
+    "r_4.0_kW_m2_m": 490.6153758358145
+  }
+}
